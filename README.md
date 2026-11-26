@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack Developer</b><br>
-  <sub>React · TypeScript · Node.js · Python · Flutter</sub>
+  <sub>React · TypeScript · Node.js · Python · React Native</sub>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ keeps it running in production.
 
 - 🔭 Currently building **[SiliconNet](https://github.com/erkmenboz/siliconnet)** — a DPI bypass proxy for macOS
 - 🌍 Case studies and CV at **[erkmenboz.com.tr](https://erkmenboz.com.tr)**
-- 💬 Ask me about React, TypeScript, Node.js, Python, or Flutter
+- 💬 Ask me about React, TypeScript, Node.js, Python, or React Native
 
 ---
 
@@ -51,8 +51,10 @@ keeps it running in production.
 
 **Mobile**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-1C2024?style=for-the-badge&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
 
 **Data**
 
